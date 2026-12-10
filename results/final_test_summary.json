@@ -1,0 +1,11 @@
+{
+    "test_samples": 179,
+    "test_sequences": 14,
+    "baseline_bands": 224,
+    "optimized_bands": 20,
+    "feature_reduction_percent": 91.07142857142857,
+    "macro_f1_change": -0.010345765980891763,
+    "inference_speedup": 1.8756212104837033,
+    "model_size_reduction_percent": 87.05059621649085,
+    "test_evaluated": true
+}

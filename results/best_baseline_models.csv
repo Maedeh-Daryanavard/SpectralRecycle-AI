@@ -1,0 +1,4 @@
+model,parameters,validation_score
+SVM,"{""C"": 10}",0.7750151143995926
+Random Forest,"{""max_depth"": 10}",0.7161677487452617
+PLS-DA,"{""n_components"": 10}",0.5053835978835979

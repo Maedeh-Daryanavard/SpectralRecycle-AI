@@ -221,3 +221,90 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Dataset files
+data/*
+!data/README.md
+
+# Model weights
+models/*
+!models/README.md
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.joblib
+*.onnx
+
+# Temporary files
+*.log
+*.tmp
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local project configuration
+configs/config.local.yaml
+
+# Generated spectral feature datasets
+results/spectral_features*.csv
+results/extraction_errors*.csv
+
+# Local virtual environment
+.venvsp/
+
+# Dataset-specific sequence identifiers
+results/split_metadata.json
+
+results/final_test_predictions.csv
+
+# Temporary smoke-test outputs
+results/*_smoke.*
+assets/*_smoke.*
+
+# Sample-level alignment data
+results/rgb_hsi_alignment.csv
+results/rgb_hsi_alignment_errors*.csv
+results/*_preview.*
+assets/*_preview.*
+
+# Dataset-derived images pending license verification
+assets/rgb_hsi_alignment.png
+assets/rgb_segmentation_examples.png
+
+# Sample-level fusion diagnostics
+results/fusion_decision_margins.csv
+
+# Sample-level multimodal evaluation details
+results/fusion_test_image_details.csv
+results/fusion_test_region_details.csv
+
+# Dataset-derived visualizations pending license verification
+assets/fusion_test_examples.png
+
+# Local inference outputs
+results/predictions/
+data/demo/
+
+# Original exploratory research notebooks
+notebooks/*.ipynb

@@ -1,0 +1,158 @@
+{
+    "test_images": 130,
+    "test_sequences": 14,
+    "device": "cpu",
+    "spectral_bands": 20,
+    "selected_band_indices": [
+        70,
+        71,
+        74,
+        76,
+        77,
+        78,
+        79,
+        82,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+    ],
+    "erosion": 4,
+    "margin": 1.0,
+    "selection_split": "validation",
+    "results": {
+        "RGB-only": {
+            "pixel_accuracy": 0.8275330763596754,
+            "miou": 0.3444842659971461,
+            "foreground_miou": 0.25956148527794537,
+            "mean_dice": 0.4663632510359349,
+            "foreground_dice": 0.39054653650472354,
+            "per_class_iou": [
+                0.8540209503123504,
+                0.31349191406410776,
+                0.43040422621574453,
+                0.32772186642268986,
+                0.16977145321259163,
+                0.0,
+                0.31597945175253844
+            ],
+            "per_class_dice": [
+                0.9212635382232027,
+                0.47734121650452294,
+                0.601793840269076,
+                0.49366041896361634,
+                0.29026431230876987,
+                0.0,
+                0.48021943098235603
+            ]
+        },
+        "Direct Fusion": {
+            "pixel_accuracy": 0.8382289006159855,
+            "miou": 0.36504418053566046,
+            "foreground_miou": 0.28354805223954554,
+            "mean_dice": 0.4791013305017266,
+            "foreground_dice": 0.40540762921481394,
+            "per_class_iou": [
+                0.8540209503123504,
+                0.3730260465994638,
+                0.30162455756290035,
+                0.5625848409782884,
+                0.08368216639494407,
+                0.0,
+                0.38037070190167666
+            ],
+            "per_class_dice": [
+                0.9212635382232027,
+                0.5433633943410283,
+                0.46345861532859794,
+                0.7200694979557981,
+                0.15444042356686047,
+                0.0,
+                0.5511138440965988
+            ]
+        },
+        "Optimized Fusion": {
+            "pixel_accuracy": 0.8368382380558894,
+            "miou": 0.366574839655004,
+            "foreground_miou": 0.2853338212121129,
+            "mean_dice": 0.4815810385076746,
+            "foreground_dice": 0.4083006218884198,
+            "per_class_iou": [
+                0.8540209503123504,
+                0.3417654438750736,
+                0.31158439907117025,
+                0.5863664631851137,
+                0.10273078752546011,
+                0.0,
+                0.3695558336158597
+            ],
+            "per_class_dice": [
+                0.9212635382232027,
+                0.5094265103266351,
+                0.4751267235136773,
+                0.7392572609078036,
+                0.18632070254606586,
+                0.0,
+                0.5396725340363373
+            ]
+        }
+    },
+    "comparison": [
+        {
+            "method": "RGB-only",
+            "pixel_accuracy": 0.8275330763596754,
+            "miou": 0.3444842659971461,
+            "foreground_miou": 0.25956148527794537,
+            "foreground_dice": 0.39054653650472354,
+            "miou_improvement": 0.0,
+            "median_latency_ms": 59.58269999973709,
+            "mean_latency_ms": 62.551100769129484,
+            "fps": 16.78339518021863,
+            "changed_regions": 0,
+            "changed_pixels": 0
+        },
+        {
+            "method": "Direct Fusion",
+            "pixel_accuracy": 0.8382289006159855,
+            "miou": 0.36504418053566046,
+            "foreground_miou": 0.28354805223954554,
+            "foreground_dice": 0.40540762921481394,
+            "miou_improvement": 0.023986566961600175,
+            "median_latency_ms": 95.11775000282796,
+            "mean_latency_ms": 97.28075769223953,
+            "fps": 10.513284849255463,
+            "changed_regions": 945,
+            "changed_pixels": 941484
+        },
+        {
+            "method": "Optimized Fusion",
+            "pixel_accuracy": 0.8368382380558894,
+            "miou": 0.366574839655004,
+            "foreground_miou": 0.2853338212121129,
+            "foreground_dice": 0.4083006218884198,
+            "miou_improvement": 0.025772335934167556,
+            "median_latency_ms": 86.31325000169454,
+            "mean_latency_ms": 88.45196615360553,
+            "fps": 11.585706713399942,
+            "changed_regions": 285,
+            "changed_pixels": 735755
+        }
+    ],
+    "absolute_miou_improvement": 0.025772335934167556,
+    "relative_miou_improvement_percent": 9.92918340969187,
+    "combined_model_size_mib": 1.9891023635864258,
+    "median_hsi_loading_ms": 40.003350004553795,
+    "corrected_pixels": 237210,
+    "damaged_pixels": 157933,
+    "changed_but_incorrect_pixels": 340612,
+    "net_corrected_pixels": 79277,
+    "test_evaluated": true
+}

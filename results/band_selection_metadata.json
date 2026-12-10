@@ -1,0 +1,31 @@
+{
+    "original_num_bands": 224,
+    "highest_validation_f1_bands": 20,
+    "configured_compact_bands": 20,
+    "selected_band_indices": [
+        70,
+        71,
+        74,
+        76,
+        77,
+        78,
+        79,
+        82,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223
+    ],
+    "feature_reduction_percent": 91.07142857142857,
+    "ranking_method": "random_forest",
+    "ranking_data": "training_only",
+    "test_evaluated": false
+}

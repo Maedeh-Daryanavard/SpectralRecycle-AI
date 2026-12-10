@@ -1,0 +1,14 @@
+{
+    "architecture": "Lightweight U-Net",
+    "device": "cpu",
+    "seed": 42,
+    "epochs": 15,
+    "best_epoch": 15,
+    "best_validation_foreground_miou": 0.27194429917602636,
+    "trainable_parameters": 482839,
+    "training_images": 603,
+    "validation_images": 119,
+    "training_seconds": 1896.571061499999,
+    "smoke_test": false,
+    "test_evaluated": false
+}

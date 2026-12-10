@@ -1,0 +1,121 @@
+
+# ==================================================
+# SpectralRecycle AI - Project Configuration
+# ==================================================
+
+project:
+  name: "SpectralRecycle AI"
+  seed: 42
+
+# Dataset configuration
+dataset:
+  root: "data/SpectralWaste-Segmentation"
+  categories_file: "categories.json"
+  samples_file: "samples.json"
+  data_directory: "data"
+  num_spectral_bands: 224
+  num_classes: 7
+  background_id: 0
+
+# Output directories
+paths:
+  results: "results"
+  models: "models"
+  assets: "assets"
+
+# Spectral feature extraction
+spectral:
+  max_images: null
+  min_class_pixels: 50
+  mask_erosion: 2
+
+# Sequence-independent data splitting
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  search_seeds: 200
+  rare_class_ids: [3, 5]
+
+# Spectral band optimization
+band_selection:
+  candidate_bands: [10, 20, 50, 100, 224]
+  selected_bands: 20
+
+  importance:
+    method: "random_forest"
+    n_estimators: 300
+    random_state: 42
+    n_jobs: -1
+
+  permutation:
+    enabled: true
+    n_repeats: 10
+
+  svm:
+    C_values: [0.1, 1, 10, 100]
+    kernel: "rbf"
+    gamma: "scale"
+    class_weight: "balanced"
+
+
+# Spectral classification
+classification:
+
+  selection_metric: "macro_f1"
+
+  pls_da:
+    n_components: [2, 3, 5, 8, 10]
+    scale: false
+
+  svm:
+    C_values: [0.1, 1, 10, 100]
+    kernel: "rbf"
+    gamma: "scale"
+    class_weight: "balanced"
+
+  random_forest:
+    n_estimators: 200
+    max_depth_values: [null, 10, 20]
+    class_weight: "balanced_subsample"
+    n_jobs: -1
+
+
+
+# RGB semantic segmentation
+segmentation:
+  image_size: 256
+  in_channels: 3
+  num_classes: 7
+  base_channels: 16
+  batch_size: 4
+  epochs: 15
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 0
+  device: "auto"
+  use_class_weights: true
+
+
+# RGB-HSI region-level fusion
+
+fusion:
+  min_region_pixels: 50
+  min_core_pixels: 50
+
+  erosion_candidates: [0, 1, 2, 3, 4]
+
+  margin_candidates: [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ]
+
+  connectivity: 8
+  selected_bands: 20
+  protected_classes: []
+

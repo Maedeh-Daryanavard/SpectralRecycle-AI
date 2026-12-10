@@ -1,0 +1,7 @@
+class_name,test,train,validation
+bag,76,383,61
+basket,15,167,26
+cardboard,18,18,11
+filament,14,15,9
+film,41,181,37
+video_tape,15,134,20

@@ -1,0 +1,13 @@
+{
+    "selection_split": "validation",
+    "validation_images": 119,
+    "spectral_bands": 20,
+    "baseline_foreground_miou": 0.27194429917602636,
+    "best_fusion_foreground_miou": 0.31031524448893877,
+    "best_erosion": 4,
+    "best_margin": 1.0,
+    "miou_improvement": 0.03837094531291241,
+    "fusion_improved": true,
+    "selected_method": "rgb_hsi_fusion",
+    "test_evaluated": false
+}
